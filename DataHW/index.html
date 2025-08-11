@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background-color: #424242;
+        }
+        .profile-card {
+            max-width: 300px;
+            margin: 50px auto;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #67ccff;
+            border-radius: 8px;
+            background-color: #fff;
+        }
+        .avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background-color: #e9ecef;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            margin: 0 auto 15px;
+        }
+        .avatar img {
+            width: 100%;
+            height: auto;
+        }
+        .skills .badge {
+            margin: 3px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card shadow-sm">
+        <div class="avatar">
+            <img src="https://github.com/TonZ35614/Pic-test/blob/main/20240303_1706001.png?raw=true" alt="Profile">
+        </div>
+        <h5 class="fw-bold">Pawat Saptanatat</h5>
+        <p class="mb-1 fw-semibold text-uppercase small">Education</p>
+        <p class="mb-3">CAMT Chang Mai University</p>
+        <p class="mb-1 fw-semibold text-uppercase small">Skills</p>
+        <div class="skills">
+            <span class="badge bg-light text-dark">HTML</span>
+            <span class="badge bg-light text-dark">CSS</span>
+            <span class="badge bg-light text-dark">JavaScript</span>
+            <span class="badge bg-light text-dark">Bootstrap</span>
+            <span class="badge bg-light text-dark">Gaming</span>
+        </div>
+
+
+        <!-- View Contact Button -->
+<a href="#" class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#contactModal">
+    View Contact
+</a>
+
+<!-- Bootstrap Modal -->
+<div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      
+      <!-- Modal Header -->
+      <div class="modal-header">
+        <h5 class="modal-title" id="contactModalLabel">Contact Information</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      
+      <!-- Modal Body -->
+      <div class="modal-body">
+        <p>Email: tonmai35614@gmail.com</p>
+        <p>Phone: 093-894-2547</p>
+        <p>Facebook: Ton Pawat</p>
+      </div>
+      
+      <!-- Modal Footer -->
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
